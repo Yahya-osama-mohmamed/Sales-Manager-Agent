@@ -1,0 +1,4 @@
+python-dotenv
+sendgrid
+# If 'agents' is not a public pypi package, it is assumed to be local/module in the same workspace
+# If needed, add OpenAI SDK, eg: openai
