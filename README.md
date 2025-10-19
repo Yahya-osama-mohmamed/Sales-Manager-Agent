@@ -108,12 +108,6 @@ Email was sent (check your inbox and spam).
 - `requirements.txt` — Python dependencies
 - `Dockerfile` — Containerization
 
----
 
-## 👏 Credits
-Inspired by the "Agentic Framework" lab exercise.
 
----
 
-## 📬 Contact & Issues
-For help or feature requests, open an issue or contact the maintainer.
